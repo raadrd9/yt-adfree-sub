@@ -1,1 +1,1 @@
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.17.145.145:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#EXIT-RU | 2568ms | 168.113.137.
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=developers.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=/ddd4367b0e96617#EXIT-AL | 2030ms | 62.101.165.9
